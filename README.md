@@ -142,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0155-min-stack](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/0155-min-stack) |
 | [1021-remove-outermost-parentheses](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/1021-remove-outermost-parentheses) |
 | [2470-removing-stars-from-a-string](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/2470-removing-stars-from-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -190,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [3275-minimum-number-of-pushes-to-type-word-i](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/3275-minimum-number-of-pushes-to-type-word-i) |
 | [3438-find-valid-pair-of-adjacent-digits-in-string](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/3438-find-valid-pair-of-adjacent-digits-in-string) |
 | [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/3442-maximum-difference-between-even-and-odd-frequency-i) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3811-reverse-degree-of-a-string](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/3811-reverse-degree-of-a-string) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/3884-first-matching-character-from-both-ends) |
@@ -358,6 +360,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2470-removing-stars-from-a-string](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/2470-removing-stars-from-a-string) |
 | [2886-faulty-keyboard](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/2886-faulty-keyboard) |
 | [3347-distribute-elements-into-two-arrays-i](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/3347-distribute-elements-into-two-arrays-i) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3811-reverse-degree-of-a-string](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/3811-reverse-degree-of-a-string) |
 | [3931-process-string-with-special-operations-i](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/3931-process-string-with-special-operations-i) |
 | [4157-reverse-words-with-same-vowel-count](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/4157-reverse-words-with-same-vowel-count) |
