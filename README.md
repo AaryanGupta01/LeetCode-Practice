@@ -109,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2106-find-greatest-common-divisor-of-array](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/2106-find-greatest-common-divisor-of-array) |
 | [2212-removing-minimum-and-maximum-from-array](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/2212-removing-minimum-and-maximum-from-array) |
 | [2256-minimum-average-difference](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/2295-replace-elements-in-an-array) |
 | [2308-divide-array-into-equal-pairs](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/2308-divide-array-into-equal-pairs) |
 | [2386-min-max-game](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/2386-min-max-game) |
 | [2421-maximum-number-of-pairs-in-array](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/2421-maximum-number-of-pairs-in-array) |
@@ -331,6 +332,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0451-sort-characters-by-frequency](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/0451-sort-characters-by-frequency) |
 | [0594-longest-harmonious-subsequence](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/0594-longest-harmonious-subsequence) |
 | [1741-sort-array-by-increasing-frequency](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/1741-sort-array-by-increasing-frequency) |
+| [2295-replace-elements-in-an-array](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/2295-replace-elements-in-an-array) |
 | [2308-divide-array-into-equal-pairs](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/2308-divide-array-into-equal-pairs) |
 | [2421-maximum-number-of-pairs-in-array](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/2421-maximum-number-of-pairs-in-array) |
 | [2594-count-pairs-of-similar-strings](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/2594-count-pairs-of-similar-strings) |
@@ -361,6 +363,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Simulation
 |  |
 | ------- |
+| [2295-replace-elements-in-an-array](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/2295-replace-elements-in-an-array) |
 | [2386-min-max-game](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/2386-min-max-game) |
 | [2470-removing-stars-from-a-string](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/2470-removing-stars-from-a-string) |
 | [2886-faulty-keyboard](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/2886-faulty-keyboard) |
