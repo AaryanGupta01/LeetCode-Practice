@@ -99,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0347-top-k-frequent-elements](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/0347-top-k-frequent-elements) |
 | [0594-longest-harmonious-subsequence](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/0594-longest-harmonious-subsequence) |
 | [0628-maximum-product-of-three-numbers](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/0628-maximum-product-of-three-numbers) |
+| [0848-shifting-letters](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/0848-shifting-letters) |
 | [0909-stone-game](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/0909-stone-game) |
 | [1036-rotting-oranges](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/1036-rotting-oranges) |
 | [1185-find-in-mountain-array](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/1185-find-in-mountain-array) |
@@ -151,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Prefix Sum
 |  |
 | ------- |
+| [0848-shifting-letters](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/0848-shifting-letters) |
 | [2256-minimum-average-difference](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/2256-minimum-average-difference) |
 | [2714-left-and-right-sum-differences](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/2714-left-and-right-sum-differences) |
 | [4284-smallest-stable-index-i](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/4284-smallest-stable-index-i) |
@@ -183,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0451-sort-characters-by-frequency](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/0451-sort-characters-by-frequency) |
 | [0541-reverse-string-ii](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/0541-reverse-string-ii) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/0557-reverse-words-in-a-string-iii) |
+| [0848-shifting-letters](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/0848-shifting-letters) |
 | [1021-remove-outermost-parentheses](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/1021-remove-outermost-parentheses) |
 | [1260-day-of-the-year](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/1260-day-of-the-year) |
 | [1844-replace-all-digits-with-characters](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/1844-replace-all-digits-with-characters) |
