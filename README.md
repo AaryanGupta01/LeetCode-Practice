@@ -107,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1574-maximum-product-of-two-elements-in-an-array](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/1574-maximum-product-of-two-elements-in-an-array) |
 | [1741-sort-array-by-increasing-frequency](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/1741-sort-array-by-increasing-frequency) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2106-find-greatest-common-divisor-of-array](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/2106-find-greatest-common-divisor-of-array) |
 | [2212-removing-minimum-and-maximum-from-array](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/2212-removing-minimum-and-maximum-from-array) |
@@ -189,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1021-remove-outermost-parentheses](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/1021-remove-outermost-parentheses) |
 | [1260-day-of-the-year](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/1260-day-of-the-year) |
 | [1844-replace-all-digits-with-characters](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2039-sum-game](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/2039-sum-game) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2269-find-the-k-beauty-of-a-number](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/2269-find-the-k-beauty-of-a-number) |
@@ -224,6 +226,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0557-reverse-words-in-a-string-iii](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0633-sum-of-square-numbers](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/0633-sum-of-square-numbers) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/3884-first-matching-character-from-both-ends) |
 | [4157-reverse-words-with-same-vowel-count](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/4157-reverse-words-with-same-vowel-count) |
 ## Binary Search
