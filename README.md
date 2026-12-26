@@ -267,6 +267,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1509-replace-employee-id-with-the-unique-identifier](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/1509-replace-employee-id-with-the-unique-identifier) |
 | [1670-patients-with-a-condition](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/1670-patients-with-a-condition) |
 | [1811-fix-names-in-a-table](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/1811-fix-names-in-a-table) |
+| [1890-the-latest-login-in-2020](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/1890-the-latest-login-in-2020) |
 ## Sorting
 |  |
 | ------- |
