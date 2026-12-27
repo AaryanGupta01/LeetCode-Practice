@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3859-maximum-product-of-two-digits](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/3859-maximum-product-of-two-digits) |
 | [3869-smallest-index-with-digit-sum-equal-to-index](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/3869-smallest-index-with-digit-sum-equal-to-index) |
+| [3894-traffic-signal-color](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/3894-traffic-signal-color) |
 | [3918-check-divisibility-by-digit-sum-and-product](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/3918-check-divisibility-by-digit-sum-and-product) |
 | [4135-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/4135-concatenate-non-zero-digits-and-multiply-by-sum-i) |
 | [4245-count-commas-in-range](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/4245-count-commas-in-range) |
@@ -208,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [3811-reverse-degree-of-a-string](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/3811-reverse-degree-of-a-string) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/3894-traffic-signal-color) |
 | [3931-process-string-with-special-operations-i](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/3931-process-string-with-special-operations-i) |
 | [4157-reverse-words-with-same-vowel-count](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/4157-reverse-words-with-same-vowel-count) |
 ## Backtracking
@@ -387,6 +389,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [3360-stone-removal-game](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3811-reverse-degree-of-a-string](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/3811-reverse-degree-of-a-string) |
+| [3894-traffic-signal-color](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/3894-traffic-signal-color) |
 | [3931-process-string-with-special-operations-i](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/3931-process-string-with-special-operations-i) |
 | [4157-reverse-words-with-same-vowel-count](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/4157-reverse-words-with-same-vowel-count) |
 | [4212-toggle-light-bulbs](https://github.com/AaryanGupta01/LeetCode-Practice/tree/master/4212-toggle-light-bulbs) |
